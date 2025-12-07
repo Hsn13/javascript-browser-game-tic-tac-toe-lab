@@ -1,0 +1,129 @@
+body {
+  background-color: #0d0d1a; 
+  color: white; 
+  font-family: "Orbitron", "Space Mono", "Arial Black", sans-serif;
+  margin: 0;
+  text-align: center;
+  padding-top: 10px; 
+}
+
+
+h1 {
+  font-size: 3em;
+  color: #ff4d4d; 
+  text-shadow: 0 0 10px #ff4d4d, 0 0 20px #ff4d4d; 
+  margin-bottom: 0.5em;
+  letter-spacing: 5px;
+}
+
+h2 {
+  font-size: 1.8em;
+  color: #cccccc; 
+  margin-bottom: 1em;
+}
+
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  width: 330px; 
+  margin: 30px auto;
+  padding: 15px;
+  border: 3px solid #ff4d4d;
+  box-shadow: 0 0 15px #ff4d4d, inset 0 0 15px #ff4d4d; 
+}
+
+
+.sqr {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #ffffff; 
+  font-size: 64px;
+  background-color: #1a1a33; 
+  color: #ff4d4d; 
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 0 5px #ffffff4d; 
+}
+
+.sqr:hover {
+  background-color: #26264d; 
+}
+
+
+/* .sqr.X {
+  color: #ffffff; 
+}
+.sqr.O {
+  color: #ff4d4d; 
+} */
+
+
+#scoreCounter {
+  display: flex;
+  justify-content: center;
+  gap: 80px; 
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #1a1a33; 
+  border-radius: 10px; 
+}
+
+.scoreWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scoreLabel {
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+  color: #cccccc;
+  font-weight: normal;
+}
+
+#xScorring,
+#oScorring {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ff4d4d; 
+  border: 2px solid #ffffff;
+  width: 60px;
+  height: 60px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #0d0d1a; 
+  box-shadow: 0 0 10px #ff4d4d; 
+}
+
+
+button {
+  margin-top: 40px;
+  padding: 12px 25px;
+  font-size: 1em;
+  background-color: transparent; 
+  border: 2px solid #ffffff; 
+  color: #ffffff; 
+  cursor: pointer;
+  box-shadow: 0 0 8px #ffffff; 
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+  letter-spacing: 2px;
+}
+
+button:hover {
+  background-color: #ff4d4d; 
+  color: #0d0d1a; 
+  border-color: #ff4d4d;
+  box-shadow: 0 0 15px #ff4d4d;
+}
+
+
+section,
+div {
+  display: block;
+}
